@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilha do Mel: mar azul, praia e farol">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD3DC"/><stop offset="1" stop-color="#F3E9D2"/></linearGradient>
+    <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E7C8C"/><stop offset="1" stop-color="#1F5A6B"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ceu)"/>
+  <circle cx="610" cy="120" r="48" fill="#D9A441"/>
+  <circle cx="610" cy="120" r="70" fill="#D9A441" opacity=".22"/>
+  <g fill="#fff" opacity=".85"><ellipse cx="170" cy="90" rx="60" ry="16"/><ellipse cx="215" cy="78" rx="40" ry="14"/><ellipse cx="420" cy="140" rx="50" ry="12"/></g>
+  <rect y="260" width="800" height="240" fill="url(#mar)"/>
+  <g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45" fill="none">
+    <path d="M60 300q20-10 40 0t40 0"/><path d="M520 330q25-10 50 0t50 0"/><path d="M300 380q25-10 50 0t50 0"/><path d="M90 430q25-10 50 0t50 0"/>
+  </g>
+  <!-- ilha -->
+  <path d="M0 330 Q120 250 300 262 Q460 272 520 330 L520 345 L0 345Z" fill="#1F4B3F"/>
+  <path d="M40 330 Q150 280 290 288 Q420 296 470 336 L470 345 L40 345Z" fill="#2F6B58"/>
+  <path d="M0 340 Q200 322 520 346 L520 372 Q260 356 0 372Z" fill="#F3E9D2"/>
+  <!-- farol -->
+  <g transform="translate(330 170)">
+    <path d="M-16 90 L-10 0 H10 L16 90Z" fill="#fff"/>
+    <rect x="-14" y="22" width="28" height="12" fill="#C94F3D"/><rect x="-13" y="52" width="26" height="12" fill="#C94F3D"/>
+    <rect x="-12" y="-14" width="24" height="14" fill="#1F4B3F"/><path d="M-16 -14 L0 -30 L16 -14Z" fill="#C94F3D"/>
+  </g>
+  <!-- barco -->
+  <g transform="translate(580 350)">
+    <path d="M-80 0 H80 L58 34 H-58Z" fill="#fff"/>
+    <rect x="-80" y="-4" width="160" height="6" fill="#D9A441"/>
+    <rect x="-30" y="-34" width="60" height="30" rx="4" fill="#F3E9D2"/><rect x="-22" y="-27" width="14" height="12" fill="#3E7C8C"/><rect x="-2" y="-27" width="14" height="12" fill="#3E7C8C"/>
+    <path d="M-100 36 q25-8 50 0t50 0t50 0t50 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+  </g>
+</svg>

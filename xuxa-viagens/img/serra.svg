@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Fim de semana na Serra: montanhas, vinhedos e pousada">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9C98B"/><stop offset=".6" stop-color="#F3E9D2"/><stop offset="1" stop-color="#F9F4E6"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ceu)"/>
+  <circle cx="190" cy="140" r="52" fill="#D9A441"/>
+  <circle cx="190" cy="140" r="78" fill="#D9A441" opacity=".2"/>
+  <!-- montanhas -->
+  <path d="M0 290 L150 150 L260 240 L400 110 L560 250 L680 170 L800 260 V500 H0Z" fill="#3E7C8C" opacity=".55"/>
+  <path d="M0 330 L120 230 L240 300 L380 200 L520 310 L660 230 L800 320 V500 H0Z" fill="#2F6B58"/>
+  <path d="M400 110 l-34 36 l22 -8 l12 14 l14 -14 l22 8z" fill="#fff" opacity=".8"/>
+  <!-- encosta com vinhedos -->
+  <path d="M0 380 Q250 320 520 360 T800 350 V500 H0Z" fill="#1F4B3F"/>
+  <g stroke="#7FB069" stroke-width="5" stroke-linecap="round" fill="none" opacity=".9">
+    <path d="M-20 420 Q250 370 520 405 T820 395"/><path d="M-20 440 Q250 392 520 426 T820 416"/>
+    <path d="M-20 460 Q250 414 520 446 T820 436"/><path d="M-20 480 Q250 436 520 466 T820 456"/>
+  </g>
+  <!-- pousada -->
+  <g transform="translate(560 270)">
+    <rect x="0" y="50" width="130" height="64" fill="#F3E9D2"/>
+    <path d="M-12 52 L65 0 L142 52Z" fill="#C94F3D"/>
+    <rect x="18" y="68" width="22" height="26" fill="#3E7C8C"/><rect x="54" y="68" width="22" height="26" fill="#3E7C8C"/>
+    <rect x="94" y="78" width="22" height="36" fill="#8A5A3B"/>
+    <rect x="95" y="14" width="14" height="30" fill="#8A5A3B"/>
+  </g>
+  <!-- cipreste -->
+  <g fill="#14352B"><path d="M520 400 q-14-60 0-120 q14 60 0 120z"/><path d="M730 410 q-12-52 0-104 q12 52 0 104z"/></g>
+</svg>

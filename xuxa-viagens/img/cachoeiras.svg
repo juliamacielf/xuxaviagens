@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Cachoeiras de Ponta Grossa: queda d'água entre rochas e mata">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE6E3"/><stop offset="1" stop-color="#F3E9D2"/></linearGradient>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#BFE0E6"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ceu)"/>
+  <!-- paredão de rocha -->
+  <path d="M0 0 H800 V210 Q650 190 560 215 L520 215 L520 190 L300 190 L290 215 Q150 190 0 230Z" fill="#6B5B4B"/>
+  <path d="M0 0 H800 V120 Q600 100 520 140 L300 140 Q180 100 0 150Z" fill="#7C6A58"/>
+  <!-- mata -->
+  <path d="M0 230 Q100 150 200 205 Q260 160 300 210 L300 500 H0Z" fill="#1F4B3F"/>
+  <path d="M800 215 Q700 140 620 200 Q570 160 520 215 L520 500 H800Z" fill="#1F4B3F"/>
+  <g fill="#2F6B58"><circle cx="60" cy="250" r="38"/><circle cx="150" cy="240" r="46"/><circle cx="240" cy="265" r="40"/><circle cx="740" cy="250" r="42"/><circle cx="650" cy="245" r="46"/><circle cx="565" cy="268" r="36"/></g>
+  <!-- cachoeira -->
+  <path d="M300 190 H520 V330 H300Z" fill="url(#agua)"/>
+  <g stroke="#fff" stroke-width="4" opacity=".8" stroke-linecap="round"><path d="M330 195V320"/><path d="M365 195V335"/><path d="M405 195V325"/><path d="M445 195V335"/><path d="M485 195V322"/></g>
+  <!-- poço -->
+  <ellipse cx="410" cy="395" rx="300" ry="62" fill="#3E7C8C"/>
+  <ellipse cx="410" cy="388" rx="250" ry="44" fill="#5AA0AE"/>
+  <ellipse cx="410" cy="335" rx="100" ry="18" fill="#fff" opacity=".75"/>
+  <g stroke="#fff" fill="none" stroke-width="3" opacity=".6" stroke-linecap="round"><path d="M250 400q20-8 40 0"/><path d="M520 405q20-8 40 0"/><path d="M380 430q20-8 40 0"/></g>
+  <!-- pedras -->
+  <g fill="#6B5B4B"><ellipse cx="170" cy="440" rx="80" ry="30"/><ellipse cx="640" cy="445" rx="90" ry="32"/><ellipse cx="420" cy="480" rx="130" ry="26"/></g>
+  <g fill="#7C6A58"><ellipse cx="160" cy="432" rx="60" ry="20"/><ellipse cx="630" cy="437" rx="68" ry="22"/></g>
+  <circle cx="690" cy="70" r="34" fill="#D9A441"/>
+</svg>

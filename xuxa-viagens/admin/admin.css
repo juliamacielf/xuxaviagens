@@ -1,0 +1,40 @@
+/* Estilos extras só do painel (usa as mesmas cores do site) */
+body.admin { background: #fafafa; }
+.admin #menu a { margin-left: 20px; }
+.tabela-rolagem { overflow-x: auto; }
+.admin table { border-collapse: collapse; width: 100%; background: white; font-size: 0.9rem; }
+.admin th, .admin td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+.admin th { background: #F3E9D2; color: #1F4B3F; }
+.form-admin-login { max-width: 320px; }
+.form-admin-login input { display: block; width: 100%; padding: 10px; margin: 6px 0 12px; box-sizing: border-box; border: 1px solid #bbb; border-radius: 4px; font-size: 1rem; }
+.msg-erro { color: #a12626; font-weight: bold; }
+
+/* ---- Painel v2 ---- */
+.menu-admin { display: flex; flex-wrap: wrap; }
+.menu-admin a { color: white; text-decoration: none; margin-left: 18px; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.menu-admin a.ativo { border-bottom-color: #D9A441; font-weight: bold; }
+.aviso-admin { padding: 10px 14px; border-radius: 4px; font-weight: bold; }
+.aviso-admin.ok { background: #dff0e6; color: #1F4B3F; }
+.aviso-admin.erro { background: #f8dcdc; color: #a12626; }
+
+.resumo-viagens { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin: 18px 0 24px; }
+.resumo-card { display: flex; flex-direction: column; gap: 2px; background: white; border: 1px solid #ddd; border-left: 4px solid #3E7C8C; border-radius: 6px; padding: 12px 14px; text-decoration: none; color: #222; }
+.resumo-card:hover, .resumo-card.ativo { border-left-color: #D9A441; background: #F3E9D2; }
+.resumo-card span { font-size: 0.85rem; color: #555; }
+.resumo-card .numero { font-size: 1.15rem; font-weight: bold; color: #1F4B3F; margin-top: 4px; }
+
+.barra-acoes { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.filtro-admin select { padding: 8px; font-size: 1rem; border: 1px solid #bbb; border-radius: 4px; max-width: 100%; }
+.botao-link { display: inline-block; text-decoration: none; background: white; }
+.admin small { color: #666; }
+.perigo { border-color: #a12626; color: #a12626; }
+.perigo:hover { background: #a12626; color: white; }
+.acoes-linha { white-space: nowrap; }
+.acoes-linha form { display: inline-block; margin: 0 2px; }
+.mini { width: 72px; height: 45px; object-fit: cover; border-radius: 4px; display: block; background: #eee; }
+.previa { width: 220px; max-width: 100%; border-radius: 6px; margin: 6px 0; display: block; }
+.titulo-form { margin-top: 40px; }
+.form-admin { background: white; border: 1px solid #ddd; border-radius: 6px; padding: 20px; max-width: 760px; }
+.form-admin input[type="file"] { margin-top: 6px; }
+.form-admin input[type="date"] { font-family: inherit; font-size: 1rem; padding: 10px; border: 1px solid #bbb; border-radius: 4px; box-sizing: border-box; width: 100%; }
+.form-admin .grade-form .campo:last-child { grid-column: 1 / -1; }

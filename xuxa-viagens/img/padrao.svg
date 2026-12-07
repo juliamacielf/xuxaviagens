@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Excursão Xuxa Viagens">
+  <rect width="800" height="500" fill="#F3E9D2"/>
+  <circle cx="620" cy="130" r="50" fill="#D9A441"/>
+  <path d="M0 360 L190 190 L330 320 L470 220 L620 340 L720 270 L800 330 V500 H0Z" fill="#3E7C8C" opacity=".6"/>
+  <path d="M0 410 L150 310 L300 400 L470 300 L650 410 L800 350 V500 H0Z" fill="#1F4B3F"/>
+  <rect x="300" y="352" width="200" height="56" rx="10" fill="#fff"/><rect x="316" y="364" width="38" height="22" rx="3" fill="#3E7C8C"/><rect x="364" y="364" width="38" height="22" rx="3" fill="#3E7C8C"/><rect x="412" y="364" width="38" height="22" rx="3" fill="#3E7C8C"/>
+  <circle cx="345" cy="412" r="14" fill="#222"/><circle cx="455" cy="412" r="14" fill="#222"/>
+</svg>

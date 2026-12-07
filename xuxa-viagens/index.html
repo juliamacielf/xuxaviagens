@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xuxa Viagens & Excursões</title>
+  <meta name="description" content="Excursões de um dia e fins de semana para praias, cachoeiras e cidades históricas, com ônibus fretado e roteiro fechado. Veja datas, valores e reserve pelo WhatsApp." />
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO E MENU -->
+  <header id="topo">
+    <div class="container header-conteudo">
+      <a href="#topo" class="logo">Xuxa Viagens & Excursões</a>
+
+      <button id="botao-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+
+      <nav id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#excursoes">Excursões</a>
+        <a href="#participar">Como participar</a>
+        <a href="#reservar">Reservar</a>
+        <a href="#depoimentos">Avaliações</a>
+        <a href="#contato">Contato</a>
+        <a href="admin/index.php" id="link-admin" class="link-admin">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>Conhecer lugares novos não devia ser complicado.</h1>
+      <p>
+        Organizamos passeios de um dia e fins de semana para praias, cachoeiras e cidades
+        históricas, com ônibus fretado e roteiro fechado.
+      </p>
+      <a href="#excursoes" class="botao">Ver próximas excursões</a>
+      <a href="#" class="botao botao-secundario link-whats" target="_blank" rel="noopener">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- SOBRE A EMPRESA -->
+  <section class="container" id="sobre">
+    <h2>Quem organiza as viagens</h2>
+    <p>
+      A Xuxa Viagens & Excursões nasceu de um hábito antigo: reunir um grupo, fechar um ônibus e sair
+      para conhecer lugares que valem o passeio. Depois de anos organizando excursões pelas
+      redes sociais, reunimos tudo em um só lugar para facilitar o acesso às informações.
+    </p>
+    <p>
+      Cuidamos de cada detalhe da logística — ônibus, paradas, horários — para que o único
+      trabalho de quem viaja seja escolher o destino e arrumar a mala.
+    </p>
+  </section>
+
+  <!-- EXCURSÕES DISPONÍVEIS (carregadas do banco de dados) -->
+  <section class="fundo-claro" id="excursoes">
+    <div class="container">
+      <h2>Próximas excursões</h2>
+      <div class="lista-excursoes" id="lista-excursoes" aria-live="polite">
+        <p class="aviso-carregando">Carregando excursões…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO PARTICIPAR -->
+  <section class="container" id="participar">
+    <h2>Como participar de uma excursão</h2>
+    <ol class="passos">
+      <li><strong>Escolha e reserve sua vaga</strong> — veja a excursão desejada acima e reserve pelo WhatsApp ou pelo formulário abaixo.</li>
+      <li><strong>Confirme o pagamento</strong> — a vaga é confirmada após o pagamento do sinal.</li>
+      <li><strong>Compareça ao ponto de saída</strong> — o local e o horário são enviados com antecedência.</li>
+      <li><strong>Aproveite a viagem</strong> — leve documento com foto e roupa confortável.</li>
+      <li><strong>Conte como foi</strong> — depois da viagem, deixe sua avaliação aqui no site.</li>
+    </ol>
+  </section>
+
+  <!-- FORMULÁRIO DE RESERVA / INFORMAÇÕES -->
+  <section class="fundo-claro" id="reservar">
+    <div class="container">
+      <h2>Reserve sua vaga ou tire dúvidas</h2>
+      <p>Preencha seus dados e o WhatsApp vai abrir com a mensagem já pronta para você enviar.</p>
+
+      <form id="form-contato" class="formulario" novalidate>
+        <!-- campo-isca contra robôs: não preencha -->
+        <div class="campo-isca" aria-hidden="true">
+          <label for="c-site">Não preencha este campo</label>
+          <input type="text" id="c-site" name="site" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="grade-form">
+          <div class="campo">
+            <label for="c-nome">Nome *</label>
+            <input type="text" id="c-nome" name="nome" maxlength="100" required autocomplete="name" />
+          </div>
+          <div class="campo">
+            <label for="c-telefone">Telefone / WhatsApp com DDD *</label>
+            <input type="tel" id="c-telefone" name="telefone" placeholder="(41) 99999-8888" maxlength="20" required autocomplete="tel" />
+          </div>
+          <div class="campo">
+            <label for="c-email">E-mail (opcional)</label>
+            <input type="email" id="c-email" name="email" maxlength="150" autocomplete="email" />
+          </div>
+          <div class="campo">
+            <label for="c-excursao">Excursão</label>
+            <select id="c-excursao" name="excursao_id">
+              <option value="0">Ainda não escolhi</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="c-pessoas">Quantas pessoas?</label>
+            <input type="number" id="c-pessoas" name="pessoas" min="1" max="50" value="1" required />
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="c-mensagem">Mensagem (opcional)</label>
+          <textarea id="c-mensagem" name="mensagem" rows="3" maxlength="1000" placeholder="Ponto de saída, dúvidas, necessidades especiais…"></textarea>
+        </div>
+
+
+        <button type="submit" class="botao botao-form" id="btn-contato">Enviar pelo WhatsApp</button>
+        <p class="retorno-form" id="retorno-contato" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="fundo-escuro" id="depoimentos">
+    <div class="container">
+      <h2>Quem já viajou com a gente</h2>
+
+      <div class="filtro-avaliacoes">
+        <label for="filtro-excursao">Ver avaliações de:</label>
+        <select id="filtro-excursao">
+          <option value="0">Todas as excursões</option>
+        </select>
+      </div>
+
+      <div class="lista-depoimentos" id="lista-avaliacoes" aria-live="polite">
+        <p>Carregando avaliações…</p>
+      </div>
+
+      <h3 class="titulo-avaliar">Viajou com a gente? Avalie sua excursão</h3>
+      <form id="form-avaliacao" class="formulario formulario-claro" novalidate>
+        <div class="campo-isca" aria-hidden="true">
+          <label for="a-site">Não preencha este campo</label>
+          <input type="text" id="a-site" name="site" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="grade-form">
+          <div class="campo">
+            <label for="a-excursao">Qual excursão você fez? *</label>
+            <select id="a-excursao" name="excursao_id" required>
+              <option value="0">Escolha…</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="a-nome">Seu nome *</label>
+            <input type="text" id="a-nome" name="nome" maxlength="80" required autocomplete="given-name" />
+          </div>
+        </div>
+
+        <fieldset class="estrelas" aria-label="Nota de 1 a 5 estrelas">
+          <legend>Sua nota *</legend>
+          <div class="estrelas-linha">
+            <input type="radio" id="nota5" name="nota" value="5" /><label for="nota5" title="5 estrelas">★<span class="so-leitor">5 estrelas</span></label>
+            <input type="radio" id="nota4" name="nota" value="4" /><label for="nota4" title="4 estrelas">★<span class="so-leitor">4 estrelas</span></label>
+            <input type="radio" id="nota3" name="nota" value="3" /><label for="nota3" title="3 estrelas">★<span class="so-leitor">3 estrelas</span></label>
+            <input type="radio" id="nota2" name="nota" value="2" /><label for="nota2" title="2 estrelas">★<span class="so-leitor">2 estrelas</span></label>
+            <input type="radio" id="nota1" name="nota" value="1" /><label for="nota1" title="1 estrela">★<span class="so-leitor">1 estrela</span></label>
+          </div>
+        </fieldset>
+
+        <div class="campo">
+          <label for="a-comentario">Como foi a viagem? *</label>
+          <textarea id="a-comentario" name="comentario" rows="3" maxlength="500" required></textarea>
+        </div>
+
+        <button type="submit" class="botao botao-form" id="btn-avaliacao">Publicar avaliação</button>
+        <p class="retorno-form" id="retorno-avaliacao" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="container" id="contato">
+    <h2>Fale com a gente</h2>
+    <p><strong>WhatsApp:</strong> <span id="whats-texto">(00) 00000-0000</span></p>
+    <p><strong>E-mail:</strong> <a id="email-link" href="mailto:contato@xuxaviagens.com.br">contato@xuxaviagens.com.br</a></p>
+    <a href="#" class="botao link-whats" target="_blank" rel="noopener">
+      Chamar no WhatsApp
+    </a>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2026 Xuxa Viagens & Excursões</p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="#" class="whats-flutuante link-whats" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- LOGIN DO ADMINISTRADOR (envia a senha para o painel em admin/) -->
+  <dialog id="dialogo-admin" class="dialogo-admin" aria-labelledby="titulo-admin">
+    <form method="post" action="admin/index.php">
+      <h2 id="titulo-admin">Área do administrador</h2>
+      <p>Digite a senha para entrar no painel.</p>
+      <label for="admin-senha">Senha</label>
+      <input type="password" id="admin-senha" name="senha" required autocomplete="current-password" />
+      <div class="dialogo-botoes">
+        <button type="submit" class="botao">Entrar</button>
+        <button type="button" id="fechar-admin" class="botao-detalhes">Cancelar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

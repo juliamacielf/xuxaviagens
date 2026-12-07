@@ -1,0 +1,292 @@
+/* Cores e fonte usadas no site */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+a {
+  color: #3E7C8C;
+}
+
+/* Botões */
+.botao {
+  display: inline-block;
+  background: #D9A441;
+  color: #1F4B3F;
+  padding: 12px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.botao-secundario {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+/* Cabeçalho */
+header {
+  background: #1F4B3F;
+}
+
+.header-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+#menu a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+#botao-menu {
+  display: none;
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+  background: #1F4B3F;
+  color: white;
+  text-align: left;
+  padding-bottom: 60px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  max-width: 600px;
+}
+
+/* Excursões */
+.fundo-claro {
+  background: #F3E9D2;
+}
+
+.lista-excursoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.data-valor {
+  color: #3E7C8C;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.botao-detalhes {
+  background: none;
+  border: 1px solid #1F4B3F;
+  color: #1F4B3F;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.detalhes {
+  display: none;
+  margin-top: 12px;
+}
+
+.detalhes.mostrar {
+  display: block;
+}
+
+/* Como participar */
+.passos {
+  padding-left: 20px;
+}
+
+.passos li {
+  margin-bottom: 16px;
+}
+
+/* Depoimentos */
+.fundo-escuro {
+  background: #1F4B3F;
+  color: white;
+}
+
+.lista-depoimentos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+blockquote {
+  margin: 0;
+  padding-left: 15px;
+  border-left: 3px solid #D9A441;
+}
+
+/* Rodapé */
+footer {
+  background: #163A30;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Celular */
+@media (max-width: 700px) {
+  #botao-menu {
+    display: block;
+  }
+
+  #menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #menu.mostrar {
+    display: flex;
+  }
+
+  #menu a {
+    margin: 10px 0 0 0;
+  }
+}
+
+/* ============================================================
+   ADIÇÕES — imagens, avaliações, formulários, WhatsApp
+   ============================================================ */
+
+html { scroll-behavior: smooth; }
+header { position: sticky; top: 0; z-index: 20; }
+section[id] { scroll-margin-top: 70px; }
+
+.botao { border: 0; cursor: pointer; font-size: 1rem; font-family: inherit; }
+.botao-secundario { border: 2px solid white; }
+:focus-visible { outline: 3px solid #D9A441; outline-offset: 2px; }
+
+/* Cards de excursão com imagem */
+.card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.card-imagem { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #dfe9e6; }
+.card-corpo { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+.card-corpo p { margin: 0 0 10px; }
+.card-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+.botao-detalhes { font-family: inherit; font-size: 0.9rem; }
+.botao-detalhes:hover { background: #1F4B3F; color: white; }
+.botao-reservar { background: #D9A441; border-color: #D9A441; font-weight: bold; }
+.botao-reservar:hover { background: #c4912f; border-color: #c4912f; color: #1F4B3F; }
+.detalhes ul { margin: 6px 0 0; padding-left: 20px; }
+.aviso-carregando, .aviso-erro { grid-column: 1 / -1; }
+
+/* Estrelas (exibição) */
+.nota-media { display: flex; align-items: center; gap: 6px; font-size: 0.9rem; color: #555; margin-bottom: 10px; }
+.estrelas-exibir { color: #D9A441; letter-spacing: 1px; font-size: 1.1rem; white-space: nowrap; }
+.estrelas-exibir .vazia { color: #ccc; }
+
+/* Avaliações */
+.filtro-avaliacoes { margin-bottom: 24px; }
+.filtro-avaliacoes select { margin-left: 8px; }
+.lista-depoimentos blockquote footer { background: none; padding: 0; text-align: left; margin-top: 8px; color: #F3E9D2; font-size: 0.9rem; }
+.lista-depoimentos blockquote .estrelas-exibir { display: block; margin-bottom: 4px; }
+.lista-depoimentos .depoimento-excursao { opacity: .8; font-size: 0.85rem; }
+.titulo-avaliar { margin-top: 48px; }
+
+/* Formulários */
+.formulario { max-width: 760px; margin-top: 20px; }
+.grade-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.campo { margin-bottom: 16px; display: flex; flex-direction: column; }
+.campo label, .canal legend, .estrelas legend { font-weight: bold; margin-bottom: 4px; }
+.formulario input[type="text"], .formulario input[type="tel"], .formulario input[type="email"],
+.formulario input[type="number"], .formulario select, .formulario textarea,
+.filtro-avaliacoes select {
+  font-family: inherit; font-size: 1rem; padding: 10px; border: 1px solid #bbb;
+  border-radius: 4px; width: 100%; box-sizing: border-box; background: white; color: #222;
+}
+.filtro-avaliacoes select { width: auto; max-width: 100%; }
+.formulario textarea { resize: vertical; }
+.canal, .estrelas { border: 0; padding: 0; margin: 0 0 16px; }
+.canal label { margin-right: 20px; font-weight: normal; cursor: pointer; }
+.botao-form { margin-right: 0; }
+.botao-form[disabled] { opacity: .6; cursor: wait; }
+.retorno-form { margin-top: 12px; font-weight: bold; min-height: 1.4em; }
+.retorno-form.ok { color: #1F4B3F; }
+.retorno-form.erro { color: #a12626; }
+.formulario-claro { background: white; color: #222; padding: 24px; border-radius: 6px; }
+.formulario-claro .retorno-form.ok { color: #1F4B3F; }
+.campo-isca { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.so-leitor { position: absolute; left: -9999px; }
+
+/* Escolha de estrelas (as 5 em ordem inversa para o hover pintar as anteriores) */
+.estrelas-linha { display: inline-flex; flex-direction: row-reverse; justify-content: flex-end; }
+.estrelas-linha input { position: absolute; opacity: 0; pointer-events: none; }
+.estrelas-linha label { font-size: 2.2rem; line-height: 1; color: #ccc; cursor: pointer; padding: 0 2px; transition: color .1s; }
+.estrelas-linha input:checked ~ label,
+.estrelas-linha label:hover,
+.estrelas-linha label:hover ~ label { color: #D9A441; }
+.estrelas-linha input:focus-visible + label { outline: 3px solid #3E7C8C; outline-offset: 2px; border-radius: 4px; }
+
+/* Botão flutuante do WhatsApp */
+.whats-flutuante {
+  position: fixed; right: 18px; bottom: 18px; z-index: 30;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #D9A441; color: #1F4B3F; font-weight: bold; text-decoration: none;
+  padding: 12px 18px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.3);
+}
+.whats-flutuante:hover { background: #c4912f; }
+
+@media (max-width: 700px) {
+  .container { padding: 40px 16px; }
+  .header-conteudo { flex-wrap: wrap; }
+  .hero h1 { font-size: 1.6rem; }
+  .botao { margin-right: 6px; }
+  .whats-flutuante span { display: none; }
+  .whats-flutuante { padding: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Login do administrador (menu + janela) */
+#menu a.link-admin { border: 1px solid rgba(255,255,255,.7); border-radius: 4px; padding: 4px 12px; }
+#menu a.link-admin:hover { background: #D9A441; border-color: #D9A441; color: #1F4B3F; }
+.dialogo-admin { border: 0; border-radius: 8px; padding: 24px; width: min(360px, calc(100% - 32px)); box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+.dialogo-admin::backdrop { background: rgba(22,58,48,.7); }
+.dialogo-admin h2 { font-size: 1.3rem; margin-bottom: 4px; color: #1F4B3F; }
+.dialogo-admin p { margin: 0 0 14px; color: #555; }
+.dialogo-admin label { font-weight: bold; display: block; margin-bottom: 4px; }
+.dialogo-admin input[type="password"] { width: 100%; box-sizing: border-box; padding: 10px; font-size: 1rem; border: 1px solid #bbb; border-radius: 4px; }
+.dialogo-botoes { display: flex; gap: 10px; align-items: center; margin-top: 16px; }
+.dialogo-botoes .botao { margin: 0; }
+@media (max-width: 700px) { #menu a.link-admin { display: inline-block; align-self: flex-start; margin-top: 10px; } }
